@@ -1,0 +1,117 @@
+/* ============================================================
+   COLUMN CAROUSEL — ported from the supplied ColumnCarousel
+   reference (React + CSS). Behaviour, timing and settings kept.
+   Only the images and the surrounding palette are local.
+   ============================================================ */
+
+.velox-column-carousel{
+  --column-carousel-lean:40deg;--column-carousel-rotate:-30deg;--column-carousel-depth:2400px;--column-carousel-pulse:20;--column-carousel-zoom:1.55;
+  --column-carousel-sway:8deg;--column-carousel-speed:42s;--column-carousel-gap:2cqw;--column-carousel-radius:10px;--column-carousel-bg:#f2eee2;--col:15.5cqw;
+  container-type:inline-size;position:relative;width:100%;max-width:100%;height:100svh;min-height:420px;overflow:clip;background:var(--column-carousel-bg);
+}
+.velox-column-carousel *,.velox-column-carousel *::before,.velox-column-carousel *::after{box-sizing:border-box}
+
+/* Perspective stays on the stage and the rotation on its children: on one
+   element the vanishing point would turn with the grid. */
+.velox-column-carousel__stage{
+  position:absolute;inset:0;perspective:var(--column-carousel-depth);
+  animation:velox-column-carousel-pulse calc(var(--column-carousel-speed) * .8) ease-in-out infinite paused;
+}
+.velox-column-carousel[data-running]:not([data-playing="false"]) .velox-column-carousel__stage{animation-play-state:running}
+
+/* The pulse and sway keyframes are symmetric, so reversing them changes
+   nothing: start half a period in instead. */
+.velox-column-carousel[data-pulse="out"] .velox-column-carousel__stage{animation-delay:calc(var(--column-carousel-speed) * -.4)}
+.velox-column-carousel[data-pulse="off"] .velox-column-carousel__stage{animation:none}
+@keyframes velox-column-carousel-pulse{
+  from{perspective:calc(var(--column-carousel-depth) * (1 - var(--column-carousel-pulse) / 100))}
+  50%{perspective:calc(var(--column-carousel-depth) * (1 + var(--column-carousel-pulse) / 100))}
+  to{perspective:calc(var(--column-carousel-depth) * (1 - var(--column-carousel-pulse) / 100))}
+}
+
+.velox-column-carousel__grid{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotateX(var(--column-carousel-lean))}
+
+/* The sway uses the rotate property, which adds to Rotate inside the leaning
+   plane; keep it out of transform. */
+.velox-column-carousel__plane{
+  display:flex;gap:var(--column-carousel-gap);rotate:0deg;transform:rotateZ(var(--column-carousel-rotate)) scale(var(--column-carousel-zoom));
+  animation:velox-column-carousel-sway calc(var(--column-carousel-speed) * .55) ease-in-out infinite paused;
+}
+.velox-column-carousel[data-running]:not([data-playing="false"]) .velox-column-carousel__plane{animation-play-state:running}
+.velox-column-carousel[data-sway="right"] .velox-column-carousel__plane{animation-delay:calc(var(--column-carousel-speed) * -.275)}
+.velox-column-carousel[data-sway="off"] .velox-column-carousel__plane{animation:none}
+@keyframes velox-column-carousel-sway{
+  from{rotate:calc(-1 * var(--column-carousel-sway))}
+  50%{rotate:var(--column-carousel-sway)}
+  to{rotate:calc(-1 * var(--column-carousel-sway))}
+}
+
+.velox-column-carousel__column{
+  display:flex;flex-direction:column;gap:var(--column-carousel-gap);width:var(--col);flex:none;will-change:transform;
+  animation:velox-column-carousel-flow var(--column-carousel-speed) linear infinite paused;
+}
+.velox-column-carousel[data-running]:not([data-playing="false"]) .velox-column-carousel__column{animation-play-state:running}
+
+/* One set of four cards plus the third of a gap that the third set adds;
+   the end frame equals the start. */
+@keyframes velox-column-carousel-flow{
+  from{transform:translate3d(0,0,0)}
+  to{transform:translate3d(0,calc(-100% / 3 - var(--column-carousel-gap) / 3),0)}
+}
+.velox-column-carousel__column:nth-child(1){animation-duration:calc(var(--column-carousel-speed) * 1);animation-delay:calc(var(--column-carousel-speed) * -.05)}
+.velox-column-carousel__column:nth-child(2){animation-duration:calc(var(--column-carousel-speed) * 1.34);animation-delay:calc(var(--column-carousel-speed) * -.42)}
+.velox-column-carousel__column:nth-child(3){animation-duration:calc(var(--column-carousel-speed) * .86);animation-delay:calc(var(--column-carousel-speed) * -.21)}
+.velox-column-carousel__column:nth-child(4){animation-duration:calc(var(--column-carousel-speed) * 1.52);animation-delay:calc(var(--column-carousel-speed) * -.68)}
+.velox-column-carousel__column:nth-child(5){animation-duration:calc(var(--column-carousel-speed) * 1.12);animation-delay:calc(var(--column-carousel-speed) * -.33)}
+.velox-column-carousel__column:nth-child(6){animation-duration:calc(var(--column-carousel-speed) * .94);animation-delay:calc(var(--column-carousel-speed) * -.57)}
+.velox-column-carousel__column:nth-child(7){animation-duration:calc(var(--column-carousel-speed) * 1.22);animation-delay:calc(var(--column-carousel-speed) * -.14)}
+.velox-column-carousel[data-flow="alternate"] .velox-column-carousel__column:nth-child(even){animation-direction:reverse}
+.velox-column-carousel[data-columns="6"] .velox-column-carousel__column:nth-child(n + 7){display:none}
+.velox-column-carousel[data-columns="5"] .velox-column-carousel__column:nth-child(n + 6){display:none}
+.velox-column-carousel[data-columns="6"] .velox-column-carousel__column{width:18.5cqw}
+.velox-column-carousel[data-columns="5"] .velox-column-carousel__column{width:22.5cqw}
+
+.velox-column-carousel__card{width:100%;aspect-ratio:4 / 3;flex:none;border-radius:var(--column-carousel-radius);overflow:hidden;background:#111111;box-shadow:0 18px 44px -20px rgba(0,0,0,.5)}
+.velox-column-carousel__image{display:block;width:100%;height:100%;object-fit:cover}
+
+/* Both gradients reach the background before the edge: a stop at exactly
+   100% leaves a dark hairline along the clip. */
+.velox-column-carousel__vignette{
+  position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 72% 62% at 50% 46%,transparent 38%,var(--column-carousel-bg) 94%,var(--column-carousel-bg) 100%),
+   linear-gradient(to bottom,var(--column-carousel-bg) 0%,var(--column-carousel-bg) 2%,transparent 20%,transparent 80%,var(--column-carousel-bg) 98%,var(--column-carousel-bg) 100%);
+}
+.velox-column-carousel[data-vignette="false"] .velox-column-carousel__vignette{display:none}
+@container (max-width:640px){
+  .velox-column-carousel__column,.velox-column-carousel[data-columns="6"] .velox-column-carousel__column,.velox-column-carousel[data-columns="5"] .velox-column-carousel__column{width:22cqw}
+}
+@media (prefers-reduced-motion:reduce){
+  .velox-column-carousel__column,.velox-column-carousel__plane,.velox-column-carousel__stage{animation:none}
+}
+
+/* ---- local framing (loud page integration) ---- */
+.frames{position:relative;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);background:var(--cream)}
+.frames__bar{
+  position:absolute;top:18px;left:18px;right:18px;z-index:5;display:flex;align-items:flex-start;justify-content:space-between;gap:16px;
+  pointer-events:none;
+}
+.frames__label{
+  font-family:var(--mono);font-size:9px;letter-spacing:.18em;background:var(--cream);border:2px solid var(--ink);
+  padding:7px 11px;box-shadow:4px 4px 0 var(--ink);pointer-events:auto;
+}
+.frames__label span{color:var(--red)}
+.frames__pause{
+  font-family:var(--mono);font-size:9px;letter-spacing:.14em;background:var(--cream);border:2px solid var(--ink);
+  padding:7px 11px;box-shadow:4px 4px 0 var(--ink);pointer-events:auto;transition:background .2s,color .2s;
+}
+.frames__pause:hover{background:var(--ink);color:var(--cream)}
+.frames__pause[aria-pressed="true"]{background:var(--yellow)}
+.frames__cap{
+  position:absolute;bottom:18px;left:18px;z-index:5;font-family:var(--mono);font-size:8px;letter-spacing:.16em;
+  color:#4a463d;background:var(--cream);padding:5px 8px;border:1px solid rgba(21,19,15,.3);pointer-events:none;
+}
+@media (max-width:860px){
+  .frames__cap{display:none}
+  .frames__bar{top:12px;left:12px;right:12px}
+  .velox-column-carousel{height:78svh}
+}

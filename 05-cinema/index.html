@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tamil Arasan — A Developer Picture</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230c0b0a'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='26' fill='%23ebe6da' text-anchor='middle'%3ETA%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Tamil Arasan. Software developer. A short picture about systems, factories, and the people who run them." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Inter+Tight:ital,wght@0,300..800;1,300..800&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="../shared/studio-ui.css" />
+</head>
+<body class="is-loading">
+
+<!-- countdown leader -->
+<div class="leader" id="leader" aria-hidden="true">
+  <svg class="leader__circle" viewBox="0 0 400 400">
+    <circle cx="200" cy="200" r="180" fill="none" stroke="rgba(240,233,221,.22)" stroke-width="1"/>
+    <circle cx="200" cy="200" r="120" fill="none" stroke="rgba(240,233,221,.12)" stroke-width="1"/>
+    <line x1="200" y1="0" x2="200" y2="400" stroke="rgba(240,233,221,.12)" stroke-width="1"/>
+    <line x1="0" y1="200" x2="400" y2="200" stroke="rgba(240,233,221,.12)" stroke-width="1"/>
+    <path id="leaderArc" d="" fill="none" stroke="#e10600" stroke-width="3"/>
+  </svg>
+  <div class="leader__num" id="leaderNum">3</div>
+  <div class="leader__meta"><span>T.A. PICTURES</span><span>35MM — 24 FPS</span></div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="letterbox letterbox--top" aria-hidden="true"></div>
+<div class="letterbox letterbox--bottom" aria-hidden="true"></div>
+
+<header class="hud">
+  <a class="hud__brand" href="#top">T.A.<span>PICTURES</span></a>
+  <div class="hud__center"><i></i> REEL 2026 — A DEVELOPER PICTURE</div>
+  <div class="hud__right">
+    <span class="hud__tc" id="hudTc">00:00:00:00</span>
+    <button class="sound" id="soundBtn" type="button" aria-pressed="false">SOUND OFF</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__still" aria-hidden="true"></div>
+    <div class="hero__vignette" aria-hidden="true"></div>
+
+    <div class="hero__scene">
+      <span>SCENE 01</span><span>INT. FACTORY — DAY</span>
+    </div>
+
+    <div class="hero__content">
+      <p class="hero__kicker">A PICTURE ABOUT SYSTEMS, PEOPLE &amp; THE LAST 10%</p>
+      <h1 class="hero__title">
+        <span class="l1">TAMIL</span>
+        <span class="l2">ARASAN</span>
+      </h1>
+      <p class="hero__sub"><em>software developer</em> — Chennai, India</p>
+      <p class="hero__lede">I engineer the quiet, fault-tolerant software a factory runs on — real-time dispatch telemetry, ACID-compliant project rooms, CAPEX pipelines, and edge shop-floor kiosks. The credits are long. The infrastructure is invisible.</p>
+    </div>
+
+    <div class="hero__bottom">
+      <div class="hero__meta">
+        <span>DIRECTED BY <b>TAMIL ARASAN</b></span>
+        <span>RUNNING TIME <b>PERPETUAL</b></span>
+      </div>
+      <a class="hero__scroll" href="#reel">ROLL FILM <span>↓</span></a>
+    </div>
+  </section>
+
+  <!-- REEL -->
+  <section class="reel" id="reel">
+    <div class="reel__pin">
+      <div class="reel__frames" id="reelFrames">
+        <figure class="frame is-active">
+          <img src="../assets/media/factory.jpg" alt="Factory floor at shift change">
+          <figcaption>
+            <span class="frame__act">ACT I</span>
+            <h2>The Floor</h2>
+            <p>Where the software actually lives. Glare on the screen, gloves on the hands, a shift that cannot wait for a deploy.</p>
+          </figcaption>
+        </figure>
+        <figure class="frame">
+          <img src="../assets/media/code.jpg" alt="Code on a screen">
+          <figcaption>
+            <span class="frame__act">ACT II</span>
+            <h2>The Build</h2>
+            <p>React and TypeScript on the surface. Node, Supabase and PostgreSQL underneath. A database that has to be right the first time.</p>
+          </figcaption>
+        </figure>
+        <figure class="frame">
+          <img src="../assets/media/servers.jpg" alt="Server room">
+          <figcaption>
+            <span class="frame__act">ACT III</span>
+            <h2>The Night Shift</h2>
+            <p>Ollama and Llama running locally, tools calling tools, documents that never leave the building. Experiments with consequences.</p>
+          </figcaption>
+        </figure>
+        <figure class="frame">
+          <img src="../assets/media/engineer.jpg" alt="Engineer at work">
+          <figcaption>
+            <span class="frame__act">ACT IV</span>
+            <h2>The Rollout</h2>
+            <p>Training the people who will use it tomorrow. Software is not shipped until someone on the floor trusts it.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="reel__hud">
+        <span id="reelCount">01 / 04</span>
+        <div class="reel__bar"><i id="reelBar"></i></div>
+        <span>SCROLL TO ADVANCE</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK / CREDITS -->
+  <section class="credits" id="work">
+    <div class="credits__head">
+      <p class="label">02 — SELECTED WORK</p>
+      <h2>The <em>filmography</em>.</h2>
+      <p class="credits__note">Five productions. All shipped. All still running.</p>
+    </div>
+
+    <ul class="credit-list">
+      <li>
+        <button class="credit" data-key="dms" data-img="../assets/media/factory.jpg">
+          <span class="credit__act">I</span>
+          <span class="credit__title">Dispatch Management System</span>
+          <span class="credit__role">Product design · Engineering</span>
+          <span class="credit__year">2025</span>
+          <span class="credit__arrow">↗</span>
+        </button>
+      </li>
+      <li>
+        <button class="credit" data-key="epms" data-img="../assets/media/servers.jpg">
+          <span class="credit__act">II</span>
+          <span class="credit__title">Enterprise Project Management</span>
+          <span class="credit__role">Frontend · Backend · Permissions</span>
+          <span class="credit__year">2025</span>
+          <span class="credit__arrow">↗</span>
+        </button>
+      </li>
+      <li>
+        <button class="credit" data-key="capex" data-img="../assets/media/circuit.jpg">
+          <span class="credit__act">III</span>
+          <span class="credit__title">CAPEX Tracker</span>
+          <span class="credit__role">Data modelling · Reporting</span>
+          <span class="credit__year">2025</span>
+          <span class="credit__arrow">↗</span>
+        </button>
+      </li>
+      <li>
+        <button class="credit" data-key="kiosk" data-img="../assets/media/engineer.jpg">
+          <span class="credit__act">IV</span>
+          <span class="credit__title">Shop-floor Kiosk</span>
+          <span class="credit__role">Industrial UX · Deployment</span>
+          <span class="credit__year">2025</span>
+          <span class="credit__arrow">↗</span>
+        </button>
+      </li>
+      <li>
+        <button class="credit" data-key="ai" data-img="../assets/media/abstract2.jpg">
+          <span class="credit__act">V</span>
+          <span class="credit__title">Local AI Agent</span>
+          <span class="credit__role">Ollama · RAG · Tool calling</span>
+          <span class="credit__year">2026</span>
+          <span class="credit__arrow">↗</span>
+        </button>
+      </li>
+    </ul>
+
+    <div class="credits__strip" id="creditStrip" aria-hidden="true"></div>
+  </section>
+
+  <!-- 3D / 4D PROJECTION REEL -->
+  <section class="credits" id="spatial-lab" style="padding-top: 24px; padding-bottom: 36px;">
+    <div class="credits__head">
+      <p class="label">02.5 — CGI / 4D PROJECTION</p>
+      <h2>Spatial <em>telemetry</em>.</h2>
+      <p class="credits__note">Real-time 4D Tesseract &amp; 3D parametric geometry. Drag to orbit.</p>
+    </div>
+    <div id="cinema4DLab"></div>
+  </section>
+
+  <!-- ABOUT / INTERVIEW -->
+  <section class="interview" id="about">
+    <div class="interview__sticky">
+      <p class="label">03 — INTERVIEW</p>
+      <figure class="interview__still">
+        <img src="../assets/media/desk.jpg" alt="Open office workspace">
+        <figcaption>PRODUCTION STILL — OFFICE / 2026</figcaption>
+      </figure>
+      <p class="interview__quote">“If the factory runs quieter, the build worked.”</p>
+    </div>
+
+    <div class="interview__body">
+      <div class="qa-block">
+        <span class="qa-block__q">Q.01</span>
+        <h3>Who are you, in one scene?</h3>
+        <p>Software developer at Indotech Transformer. I sit between the people who run the plant and the code that is supposed to help them. Mostly that means listening first, then deleting a spreadsheet.</p>
+      </div>
+      <div class="qa-block">
+        <span class="qa-block__q">Q.02</span>
+        <h3>What do you actually build?</h3>
+        <p>Internal products: dispatch management, project and milestone tracking, CAPEX budgets, a shop-floor kiosk for machine monitoring. Interfaces for people who are not paid to admire interfaces.</p>
+      </div>
+      <div class="qa-block">
+        <span class="qa-block__q">Q.03</span>
+        <h3>What is the twist?</h3>
+        <p>I stay for the rollout. Training, testing, the small fixes after week one. A system is not done when it compiles; it is done when the night shift stops calling you.</p>
+      </div>
+      <div class="qa-block">
+        <span class="qa-block__q">Q.04</span>
+        <h3>And the local AI?</h3>
+        <p>Ollama with Llama 3.2, tool calling, and nomic-embed-text for retrieval. Private by default. An assistant that works in the building, not in someone else's cloud.</p>
+      </div>
+      <div class="interview__facts">
+        <div><span>EDUCATION</span><b>B.Tech IT — 8.5 CGPA</b><small>Kings Engineering College, Anna University</small></div>
+        <div><span>STACK</span><b>React · TypeScript · Node · PostgreSQL</b><small>Supabase · Python · Ollama</small></div>
+        <div><span>LOCATION</span><b>Chennai, Tamil Nadu</b><small>Open to remote / hybrid</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- END CREDITS -->
+  <section class="end" id="contact">
+    <div class="end__head">
+      <p class="label">04 — END CREDITS</p>
+      <p class="end__note">No post-credit scene. Just email.</p>
+    </div>
+
+    <div class="end__fin">
+      <a class="end__title" href="mailto:tamil636@gmail.com">
+        <span>FIN</span><em>.</em>
+      </a>
+      <div class="end__reach">
+        <span>CASTING / COLLABORATION</span>
+        <a href="mailto:tamil636@gmail.com">tamil636@gmail.com</a>
+        <small>Chennai · remote or hybrid · available</small>
+      </div>
+    </div>
+
+    <div class="end__credits">
+      <div class="end__col">
+        <span>CAST</span>
+        <p>Tamil Arasan</p>
+        <p>The dispatch team</p>
+        <p>The project office</p>
+        <p>The night shift</p>
+      </div>
+      <div class="end__col">
+        <span>CRAFT</span>
+        <p>React &amp; TypeScript</p>
+        <p>Node &amp; PostgreSQL</p>
+        <p>Supabase &amp; RLS</p>
+        <p>Ollama &amp; Llama 3.2</p>
+      </div>
+      <div class="end__col">
+        <span>CONTACT</span>
+        <p><a href="mailto:tamil636@gmail.com">tamil636@gmail.com</a></p>
+        <p><a href="tel:+916369199759">+91 63691 99759</a></p>
+        <p><a href="https://linkedin.com/in/tamil-arasan-9b2418258" target="_blank" rel="noopener">LinkedIn ↗</a></p>
+        <p><a href="https://github.com/Tamilarasan117-dev" target="_blank" rel="noopener">GitHub ↗</a></p>
+      </div>
+      <div class="end__col">
+        <span>FILES</span>
+        <p><a href="../assets/media/tamil-arasan-resume.pdf" target="_blank" rel="noopener">Resume (PDF) ↗</a></p>
+        <p><a href="#top">Back to scene 01 ↑</a></p>
+      </div>
+    </div>
+
+    <footer class="end__foot">
+      <span>© 2026 T.A. PICTURES — CHENNAI</span>
+      <span>SHOT ON LOCATION. NO TEMPLATES.</span>
+      <span id="endClock">--:-- IST</span>
+    </footer>
+  </section>
+</main>
+
+<div class="cursor" id="cursor" aria-hidden="true"><span id="cursorLabel"></span></div>
+
+<!-- SCREENPLAY MODAL -->
+<div class="script" id="script" role="dialog" aria-modal="true" aria-labelledby="scriptTitle" hidden>
+  <div class="script__scrim" data-close></div>
+  <div class="script__page">
+    <button class="script__close" data-close aria-label="Close">CLOSE ✕</button>
+    <p class="script__slug" id="scriptKicker"></p>
+    <h2 id="scriptTitle"></h2>
+    <p class="script__action" id="scriptCopy"></p>
+    <ul class="script__beats" id="scriptBeats"></ul>
+    <p class="script__stack" id="scriptStack"></p>
+    <a class="script__cta" href="mailto:tamil636@gmail.com" data-close>REQUEST THE FULL CUT ↗</a>
+  </div>
+</div>
+
+<script src="../assets/vendor/gsap.min.js"></script>
+<script src="../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../assets/vendor/lenis.min.js"></script>
+<script src="../shared/studio-engine.js"></script>
+<script src="app.js?v=2"></script>
+</body>
+</html>

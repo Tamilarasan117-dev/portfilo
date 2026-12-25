@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tamil Arasan — Playground</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23f2eee2'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='26' fill='%2315130f' text-anchor='middle'%3ETA%3C/text%3E%3C/svg%3E">
+<meta name="description" content="The playground of Tamil Arasan — software developer, systems builder, occasional 3D tinkerer. Drag things." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="../shared/studio-ui.css" />
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="top__logo" href="#top">tamil<span>✳</span></a>
+  <nav class="top__nav">
+    <a href="#work">work</a>
+    <a href="#about">about</a>
+    <a href="#contact">contact</a>
+  </nav>
+  <div class="top__right">
+    <button class="sound" id="soundBtn" type="button" aria-pressed="false"><span>♪</span> sound off</button>
+    <span class="avail"><i></i> open to work</span>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO BOARD -->
+  <section class="board" id="board">
+    <div class="blob blob--1" aria-hidden="true"></div>
+    <div class="blob blob--2" aria-hidden="true"></div>
+    <div class="blob blob--3" aria-hidden="true"></div>
+
+    <div class="board__hint"><span>✳</span> drag anything. it's a playground.</div>
+
+    <div class="board__title" aria-hidden="true">
+      <span class="t1">TAMIL'S</span>
+      <span class="t2">PLAY<em>GROUND</em></span>
+    </div>
+
+    <div class="tiles" id="tiles">
+      <button class="tile tile--img" data-x="7" data-y="17" data-r="-7" data-w="200" data-project="dms" data-label="DMS">
+        <img src="../assets/media/factory.jpg" alt="Dispatch Management System">
+        <span class="tile__tag">01 / DMS</span>
+      </button>
+      <button class="tile tile--img" data-x="76" data-y="13" data-r="6" data-w="180" data-project="epms" data-label="EPMS">
+        <img src="../assets/media/servers.jpg" alt="Enterprise Project Management">
+        <span class="tile__tag">02 / EPMS</span>
+      </button>
+      <button class="tile tile--img" data-x="13" data-y="61" data-r="4" data-w="160" data-project="capex" data-label="CAPEX">
+        <img src="../assets/media/circuit.jpg" alt="CAPEX Tracker">
+        <span class="tile__tag">03 / CAPEX</span>
+      </button>
+      <button class="tile tile--img" data-x="79" data-y="57" data-r="-5" data-w="190" data-project="kiosk" data-label="KIOSK">
+        <img src="../assets/media/engineer.jpg" alt="Shop-floor kiosk">
+        <span class="tile__tag">04 / KIOSK</span>
+      </button>
+      <button class="tile tile--img" data-x="43" data-y="8" data-r="3" data-w="150" data-project="ai" data-label="AI">
+        <img src="../assets/media/abstract1.jpg" alt="Local AI agent">
+        <span class="tile__tag">05 / AI</span>
+      </button>
+
+      <div class="tile tile--note tile--lilac" data-x="30" data-y="24" data-r="-9" data-w="180">
+        <span class="note__small">currently</span>
+        <b>building systems a factory actually uses.</b>
+        <span class="note__hand">no lorem ipsum ↗</span>
+      </div>
+
+      <div class="tile tile--chip tile--mint" data-x="61" data-y="31" data-r="8" data-w="160">REACT + TS</div>
+      <div class="tile tile--chip tile--peach" data-x="22" data-y="42" data-r="5" data-w="140">CHENNAI, IN</div>
+      <div class="tile tile--chip tile--sky" data-x="68" data-y="73" data-r="-6" data-w="150">POSTGRES</div>
+
+      <div class="tile tile--sticker" data-x="4" data-y="40" data-r="-12" data-w="120">
+        <span>8.5<br><small>CGPA</small></span>
+      </div>
+
+      <div class="tile tile--polaroid" data-x="46" data-y="63" data-r="7" data-w="170">
+        <img src="../assets/media/abstract2.jpg" alt="Iridescent abstract shape">
+        <span>experiments / 2026</span>
+      </div>
+
+      <div class="tile tile--badge" data-x="88" data-y="36" data-r="10" data-w="110">
+        <span>hire<br>me?</span>
+      </div>
+
+      <div class="tile tile--chip tile--butter" data-x="33" data-y="80" data-r="-4" data-w="145">OLLAMA · LOCAL</div>
+    </div>
+
+    <div class="board__foot">
+      <div class="board__dock" aria-label="Toolbox">
+        <span class="dock__item" style="--c:#61dafb">Re</span>
+        <span class="dock__item" style="--c:#3178c6">TS</span>
+        <span class="dock__item" style="--c:#8cc84b">No</span>
+        <span class="dock__item" style="--c:#336791">Pg</span>
+        <span class="dock__item" style="--c:#3ecf8e">Sb</span>
+        <span class="dock__item" style="--c:#3776ab">Py</span>
+        <span class="dock__item" style="--c:#ff7262">Fi</span>
+        <span class="dock__item" style="--c:#1b1a18">Gh</span>
+      </div>
+      <p class="board__caption">software developer · systems, interfaces &amp; small experiments</p>
+      <a class="board__scroll" href="#work">scroll ↓</a>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__row">
+      <span>BUILT, NOT TEMPLATED <b>✳</b> PLANTS, PIXELS, POSTGRES <b>✳</b> DRAG THE TILES <b>✳</b> BUILT, NOT TEMPLATED <b>✳</b> PLANTS, PIXELS, POSTGRES <b>✳</b></span>
+      <span>BUILT, NOT TEMPLATED <b>✳</b> PLANTS, PIXELS, POSTGRES <b>✳</b> DRAG THE TILES <b>✳</b> BUILT, NOT TEMPLATED <b>✳</b> PLANTS, PIXELS, POSTGRES <b>✳</b></span>
+    </div>
+  </div>
+
+  <!-- WORK -->
+  <section class="work" id="work">
+    <div class="work__head">
+      <p class="kicker">01 / SELECTED WORK</p>
+      <h2>Five things that<br>actually shipped.</h2>
+      <p class="work__note">Click a card. No fake metrics, I promise.</p>
+    </div>
+
+    <div class="cards">
+      <button class="pcard pcard--wide" data-project="dms">
+        <div class="pcard__img"><img src="../assets/media/factory.jpg" alt="Factory floor"></div>
+        <div class="pcard__meta"><span>01 — LOGISTICS</span><span>2025</span></div>
+        <h3>Dispatch Management System</h3>
+        <p>Gate pass to gate out, in one flow.</p>
+        <span class="pcard__cta">open case ↗</span>
+      </button>
+
+      <button class="pcard" data-project="epms">
+        <div class="pcard__img pcard__img--lilac"><img src="../assets/media/servers.jpg" alt="Servers"></div>
+        <div class="pcard__meta"><span>02 — OPERATIONS</span><span>2025</span></div>
+        <h3>Enterprise Project Management</h3>
+        <p>Milestones, owners, dates.</p>
+        <span class="pcard__cta">open case ↗</span>
+      </button>
+
+      <button class="pcard" data-project="capex">
+        <div class="pcard__img pcard__img--mint"><img src="../assets/media/circuit.jpg" alt="Circuit board"></div>
+        <div class="pcard__meta"><span>03 — FINANCE</span><span>2025</span></div>
+        <h3>CAPEX Tracker</h3>
+        <p>One number everyone can trust.</p>
+        <span class="pcard__cta">open case ↗</span>
+      </button>
+
+      <button class="pcard pcard--wide pcard--flip" data-project="kiosk">
+        <div class="pcard__img pcard__img--peach"><img src="../assets/media/engineer.jpg" alt="Engineer"></div>
+        <div class="pcard__meta"><span>04 — INDUSTRIAL</span><span>2025</span></div>
+        <h3>Shop-floor Kiosk</h3>
+        <p>Machine status at the machine.</p>
+        <span class="pcard__cta">open case ↗</span>
+      </button>
+
+      <button class="pcard" data-project="ai">
+        <div class="pcard__img pcard__img--sky"><img src="../assets/media/abstract1.jpg" alt="Abstract 3D"></div>
+        <div class="pcard__meta"><span>05 — EXPERIMENTS</span><span>2026</span></div>
+        <h3>Local AI Agent</h3>
+        <p>Private, local, a little weird.</p>
+        <span class="pcard__cta">open case ↗</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about__side"><span class="kicker">02 / ABOUT</span><span class="about__num">13.08°N<br>80.27°E</span></div>
+    <div class="about__main">
+      <h2>I'm Tamil. I make<br><em>quiet software</em><br>for loud places.</h2>
+      <p class="about__copy">By day I'm a software developer at Indotech Transformer, replacing legacy paper workflows with fault-tolerant, RLS-secured web systems: real-time dispatch telemetry, ACID-compliant project tracking, CAPEX pipelines, and edge shop-floor kiosks. By night I experiment with 3D/4D WebGL shaders, Three.js, and local Llama 3.2 RAG pipelines.</p>
+      <div class="about__facts">
+        <div><span>ROLE</span><b>Software Developer</b><small>Digital Transformation &amp; IT</small></div>
+        <div><span>EDUCATION</span><b>B.Tech IT — 8.5 CGPA</b><small>Kings Engineering College</small></div>
+        <div><span>STACK</span><b>React · TypeScript · Node</b><small>PostgreSQL · Supabase · Python</small></div>
+        <div><span>OFF-SCREEN</span><b>3D, AI, long drives</b><small>and making this page draggable</small></div>
+      </div>
+      <a class="about__cta" href="../assets/media/tamil-arasan-resume.pdf" target="_blank" rel="noopener">read the actual resume ↗</a>
+    </div>
+  </section>
+
+  <!-- 3D / 4D TOYBOX -->
+  <section class="belt" id="spatial-lab" style="padding-top: 20px;">
+    <p class="kicker">02.5 / 3D &amp; 4D TOYBOX</p>
+    <div id="playground4DLab"></div>
+  </section>
+
+  <!-- TOOLBELT -->
+  <section class="belt">
+    <p class="kicker">03 / TOOLBELT</p>
+    <div class="belt__grid">
+      <div class="belt__item" style="--c:#ffe58a"><b>React</b><span>interfaces</span></div>
+      <div class="belt__item" style="--c:#b8dcff"><b>TypeScript</b><span>sanity</span></div>
+      <div class="belt__item" style="--c:#b8f2d0"><b>Node + SQL</b><span>the engine</span></div>
+      <div class="belt__item" style="--c:#c9b8ff"><b>Supabase</b><span>speed</span></div>
+      <div class="belt__item" style="--c:#ffc9a8"><b>Ollama</b><span>local brains</span></div>
+      <div class="belt__item" style="--c:#f7d6e0"><b>Three.js</b><span>play</span></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <p class="kicker">04 / SAY SOMETHING</p>
+    <a class="contact__big" href="mailto:tamil636@gmail.com">let's<br><em>play.</em></a>
+    <div class="contact__row">
+      <a href="mailto:tamil636@gmail.com">tamil636@gmail.com ↗</a>
+      <a href="https://linkedin.com/in/tamil-arasan-9b2418258" target="_blank" rel="noopener">linkedin</a>
+      <a href="https://github.com/Tamilarasan117-dev" target="_blank" rel="noopener">github</a>
+      <a href="tel:+916369199759">+91 63691 99759</a>
+    </div>
+    <footer class="foot">
+      <span>© 2026 Tamil Arasan</span>
+      <span>made with too many tabs open</span>
+      <span>Chennai, IN</span>
+    </footer>
+  </section>
+</main>
+
+<div class="cursor" id="cursor" aria-hidden="true">drag</div>
+
+<div class="case" id="case" role="dialog" aria-modal="true" aria-labelledby="caseTitle" hidden>
+  <div class="case__scrim" data-close></div>
+  <div class="case__panel">
+    <button class="case__close" data-close aria-label="Close">✕</button>
+    <p class="case__kicker" id="caseKicker"></p>
+    <h2 id="caseTitle"></h2>
+    <p class="case__copy" id="caseCopy"></p>
+    <ul class="case__points" id="casePoints"></ul>
+    <p class="case__stack" id="caseStack"></p>
+    <a class="case__cta" href="mailto:tamil636@gmail.com" data-close>say hi ↗</a>
+  </div>
+</div>
+
+<script src="../assets/vendor/gsap.min.js"></script>
+<script src="../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../assets/vendor/lenis.min.js"></script>
+<script src="../shared/studio-engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

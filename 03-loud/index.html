@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tamil Arasan — Loud &amp; Employed</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23f2eee2'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='26' fill='%2315130f' text-anchor='middle'%3ETA%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Tamil Arasan. Software developer. I make the systems your factory actually runs on. Loud portfolio, quiet software." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Caveat:wght@500;600&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="carousel.css" />
+<link rel="stylesheet" href="../shared/studio-ui.css" />
+</head>
+<body class="is-loading">
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__stamp" id="stamp">TAMIL<br>ARASAN</div>
+  <div class="loader__meta"><span>PORTFOLIO / 2026</span><span>CHENNAI, IN</span></div>
+</div>
+
+<header class="nav">
+  <a href="#top" class="nav__logo" aria-label="Tamil Arasan home">TA<sup>®</sup></a>
+  <nav class="nav__links" aria-label="Main">
+    <a href="#work">WORK</a>
+    <a href="#about">ABOUT</a>
+    <a href="#ask">FAQ</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+  <div class="nav__right">
+    <button class="sound" id="soundBtn" type="button" aria-pressed="false"><span class="sound__dot"></span><span id="soundLabel">SOUND OFF</span></button>
+    <span class="badge">● OPEN TO WORK</span>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__meta reveal">
+      <span>SOFTWARE DEVELOPER</span>
+      <span>CHENNAI, INDIA</span>
+      <span>EST. 2003 — STILL COOKING</span>
+    </div>
+
+    <p class="hero__hello reveal">HELLO, <span id="who">RECRUITER</span> <span class="wave">👋</span></p>
+
+    <h1 class="hero__title">
+      <span class="hero__line hero__line--1"><span>TAMIL</span></span>
+      <span class="hero__line hero__line--2"><span>ARASAN<em>.</em></span></span>
+    </h1>
+
+    <div class="hero__sticker" aria-hidden="true">
+      <svg viewBox="0 0 200 200" class="hero__seal">
+        <defs><path id="circlePath" d="M 100,100 m -74,0 a 74,74 0 1,1 148,0 a 74,74 0 1,1 -148,0"/></defs>
+        <text><textPath href="#circlePath">OPEN TO WORK • OPEN TO WORK • OPEN TO WORK • </textPath></text>
+      </svg>
+      <span>✳</span>
+    </div>
+
+    <div class="hero__foot">
+      <p class="hero__lede reveal">I architect the fault-tolerant software your factory <em>actually</em> runs on — real-time dispatch telemetry, ACID-compliant project rooms, CAPEX pipelines, and edge shop-floor kiosks. Loud portfolio. <b>Quiet software.</b></p>
+      <div class="hero__cta reveal">
+        <a href="#work" class="btn btn--ink">SEE THE WORK <span>↓</span></a>
+        <a href="mailto:tamil636@gmail.com" class="btn btn--ghost">HIRE ME <span>↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker ticker--ink" aria-hidden="true">
+    <div class="ticker__row">
+      <span>PUT ME TO WORK <b>✳</b> PUT ME TO WORK <b>✳</b> PUT ME TO WORK <b>✳</b> PUT ME TO WORK <b>✳</b></span>
+      <span>PUT ME TO WORK <b>✳</b> PUT ME TO WORK <b>✳</b> PUT ME TO WORK <b>✳</b> PUT ME TO WORK <b>✳</b></span>
+    </div>
+  </div>
+
+  <!-- STATEMENT -->
+  <section class="statement" id="about">
+    <div class="statement__tag"><span>01</span> THE PITCH</div>
+    <h2 class="statement__big">
+      <span class="rev">I DON'T</span> <span class="hl">DESIGN</span> <span class="rev">DASHBOARDS.</span>
+      <span class="rev">I DELETE</span> <span class="outline">SPREADSHEETS.</span>
+    </h2>
+    <div class="statement__grid">
+      <p class="statement__copy">Six years ago I was the person fighting with registers. Now I build the systems that replace them. Dispatch workflows, project rooms, CAPEX tracking, kiosks on the factory floor — software that has to work at 7 AM with gloves on.</p>
+      <div class="statement__facts">
+        <div><span>NOW</span><b>Software Developer — Digital Transformation &amp; IT</b><em>Indotech Transformer Ltd</em></div>
+        <div><span>BEFORE</span><b>B.Tech IT, 8.5 CGPA</b><em>Kings Engineering College</em></div>
+        <div><span>WEAPONS</span><b>React · TypeScript · Node · PostgreSQL · Supabase</b><em>+ a local Llama that never leaves the building</em></div>
+        <div><span>BASED</span><b>Chennai, Tamil Nadu</b><em>Available remote / hybrid</em></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLUMN CAROUSEL — supplied resource, ported to vanilla -->
+  <section class="frames" aria-label="Selected work stills">
+    <div class="frames__bar">
+      <p class="frames__label"><span>✳</span> IN MOTION — SELECTED FRAMES / 2021–2026</p>
+      <button class="frames__pause" id="carouselPause" type="button" aria-pressed="false">PAUSE MOTION</button>
+    </div>
+    <section class="velox-column-carousel" id="columnCarousel" data-columns="7" data-flow="alternate" data-sway="left" data-pulse="in" data-vignette="true" data-playing="true" aria-label="Selected work stills" style="--column-carousel-bg:#f2eee2">
+      <div class="velox-column-carousel__stage" aria-hidden="true">
+        <div class="velox-column-carousel__grid">
+          <div class="velox-column-carousel__plane" id="carouselPlane"></div>
+        </div>
+      </div>
+      <div class="velox-column-carousel__vignette" aria-hidden="true"></div>
+    </section>
+    <p class="frames__cap">7 COLUMNS / 84 STILLS / 1 INTERSECTION OBSERVER</p>
+  </section>
+
+  <!-- WORK -->
+  <section class="work" id="work">
+    <div class="work__head">
+      <div class="work__tag"><span>02</span> SELECTED WORK</div>
+      <p class="work__note">Five systems. Zero lorem ipsum. Hover, then click.</p>
+    </div>
+
+    <ul class="work__list">
+      <li>
+        <button class="row" data-img="../assets/media/factory.jpg" data-title="Dispatch Management System" data-kicker="CASE 01 / LOGISTICS" data-copy="A dispatch desk rebuilt as one continuous flow — work order, packing, loading, vehicle, gate, documents. The register is gone. The paper is gone. The visibility stayed." data-points="6 connected workflow stages|Role-based access with database policies|Packed / loaded visibility in real time|Gate-pass and dispatch documentation" data-stack="React · Vite · Supabase · PostgreSQL">
+          <span class="row__no">01</span>
+          <span class="row__name">DISPATCH MGMT</span>
+          <span class="row__desc">From gate pass to gate out.</span>
+          <span class="row__tags">REACT / SUPABASE</span>
+          <span class="row__arrow">↗</span>
+        </button>
+      </li>
+      <li>
+        <button class="row" data-img="../assets/media/servers.jpg" data-title="Enterprise Project Management" data-kicker="CASE 02 / OPERATIONS" data-copy="Projects, milestones, assignments, dates and progress in one room. Built around the way a project actually slips, not the way a Gantt chart pretends it doesn't." data-points="Milestones and task ownership|Gantt-style schedule visibility|Role and permission management|Backend validation for access control" data-stack="React · Node.js · Supabase · PostgreSQL">
+          <span class="row__no">02</span>
+          <span class="row__name">EPMS / PMS</span>
+          <span class="row__desc">Every promise, with a date on it.</span>
+          <span class="row__tags">REACT / NODE</span>
+          <span class="row__arrow">↗</span>
+        </button>
+      </li>
+      <li>
+        <button class="row" data-img="../assets/media/circuit.jpg" data-title="CAPEX Tracker" data-kicker="CASE 03 / FINANCE" data-copy="Capital expenditure, consolidated. Budgets, requisitions, purchase orders and invoices stop living in four spreadsheets with four different truths." data-points="Budget vs. commitment visibility|Purchase requisition and PO tracking|Invoice-linked records|Review-ready reporting structure" data-stack="React · Database-backed workflow">
+          <span class="row__no">03</span>
+          <span class="row__name">CAPEX TRACKER</span>
+          <span class="row__desc">One number everyone can trust.</span>
+          <span class="row__tags">REACT / SQL</span>
+          <span class="row__arrow">↗</span>
+        </button>
+      </li>
+      <li>
+        <button class="row" data-img="../assets/media/engineer.jpg" data-title="Shop-floor Kiosk" data-kicker="CASE 04 / INDUSTRIAL" data-copy="A workstation kiosk that puts machine status where the operator stands — including pause and resume — designed for glare, gloves, and a shift that cannot wait for a spinner." data-points="Machine operation monitoring|Kiosk deployment and configuration|Operator training and rollout|Issue tracking across machine workflows" data-stack="Kiosk UI · Industrial integration · On-site rollout">
+          <span class="row__no">04</span>
+          <span class="row__name">FLOOR KIOSK</span>
+          <span class="row__desc">Software at the machine, not the office.</span>
+          <span class="row__tags">INDUSTRIAL / UX</span>
+          <span class="row__arrow">↗</span>
+        </button>
+      </li>
+      <li>
+        <button class="row" data-img="../assets/media/abstract1.jpg" data-title="Local AI Agent" data-kicker="CASE 05 / EXPERIMENTS" data-copy="A private assistant running on the machine, not someone else's cloud. Tool calling for calculations, dates and documents, embeddings for retrieval, and a memory that persists." data-points="Ollama + Llama 3.2, fully local|Tool calling for utilities|nomic-embed-text retrieval|Persistent conversation context" data-stack="Python · Ollama · Llama 3.2 · RAG">
+          <span class="row__no">05</span>
+          <span class="row__name">LOCAL AI</span>
+          <span class="row__desc">Intelligence that never leaves the room.</span>
+          <span class="row__tags">PYTHON / OLLAMA</span>
+          <span class="row__arrow">↗</span>
+        </button>
+      </li>
+    </ul>
+    <div class="work__foot"><span>MORE ON GITHUB</span><a href="https://github.com/Tamilarasan117-dev" target="_blank" rel="noopener">Tamilarasan117-dev ↗</a></div>
+  </section>
+
+  <!-- 3D / 4D SPATIAL LAB -->
+  <section class="skills" id="spatial-lab" style="padding-top: 24px;">
+    <div class="skills__tag"><span>02.5</span> 3D / 4D SIMULATION LAB</div>
+    <p style="max-width: 62ch; margin: 0 0 20px; opacity: 0.8; line-height: 1.55;">
+      Drag to orbit in 3D space or shift the 4th-dimensional W-projection plane in real time. Built with pure stereographic projection physics.
+    </p>
+    <div id="loud4DLab"></div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="skills__tag"><span>03</span> THE TOOLBOX</div>
+    <div class="stickers" aria-label="Skills">
+      <span class="sticker s-red" style="--r:-3deg">REACT</span>
+      <span class="sticker s-blue" style="--r:2deg">TYPESCRIPT</span>
+      <span class="sticker" style="--r:-1.5deg">NODE.JS</span>
+      <span class="sticker s-yellow" style="--r:3deg">POSTGRESQL</span>
+      <span class="sticker s-pink" style="--r:-2deg">SUPABASE</span>
+      <span class="sticker" style="--r:1deg">RLS</span>
+      <span class="sticker s-blue" style="--r:-3.5deg">PYTHON</span>
+      <span class="sticker" style="--r:2.5deg">JAVA</span>
+      <span class="sticker s-red" style="--r:-1deg">VITE</span>
+      <span class="sticker s-yellow" style="--r:3.5deg">REST APIs</span>
+      <span class="sticker s-pink" style="--r:-2.5deg">OLLAMA</span>
+      <span class="sticker" style="--r:1.5deg">LLAMA 3.2</span>
+      <span class="sticker s-blue" style="--r:-1deg">RAG</span>
+      <span class="sticker" style="--r:2deg">GIT</span>
+      <span class="sticker s-red" style="--r:-3deg">FIGMA-ISH</span>
+      <span class="sticker s-yellow" style="--r:1deg">CURSOR</span>
+      <span class="sticker" style="--r:-2deg">LAN / WAN</span>
+      <span class="sticker s-pink" style="--r:3deg">RS-485</span>
+    </div>
+    <p class="skills__note">Bars and percentages are for cowards. This is what I actually reach for.</p>
+  </section>
+
+  <!-- FAQ -->
+  <section class="ask" id="ask">
+    <div class="ask__tag"><span>04</span> BEFORE YOU ASK</div>
+    <div class="ask__list">
+      <details class="qa" open>
+        <summary><span>01</span> WHAT DO YOU ACTUALLY DO?</summary>
+        <p>I turn operational chaos into products. Dispatch registers, project trackers, CAPEX sheets, machine logs — I map the workflow, design the interface, build the thing, and stay for the rollout.</p>
+      </details>
+      <details class="qa">
+        <summary><span>02</span> ARE YOU A DESIGNER?</summary>
+        <p>No. I'm a developer with taste, and I use it. I can carry an interface from rough idea to shipped product without waiting for someone to hand me a Figma file.</p>
+      </details>
+      <details class="qa">
+        <summary><span>03</span> WHAT'S YOUR STACK, REALLY?</summary>
+        <p>React + TypeScript on the front, Node and PostgreSQL behind it, Supabase when speed matters. Python and Ollama for local AI experiments. I pick boring tools that survive Monday morning.</p>
+      </details>
+      <details class="qa">
+        <summary><span>04</span> CAN YOU HANDLE NON-TECHNICAL STAKEHOLDERS?</summary>
+        <p>I do it every day. The people who use my software are operators, dispatch teams, project managers and finance. If I can't explain it to them, I haven't finished building it.</p>
+      </details>
+      <details class="qa">
+        <summary><span>05</span> WHAT DO YOU WANT NEXT?</summary>
+        <p>Harder systems. Bigger scale. A team that cares about the last 10%. And a product where "it works on my machine" is not the release note.</p>
+      </details>
+    </div>
+  </section>
+
+  <div class="ticker ticker--red" aria-hidden="true">
+    <div class="ticker__row">
+      <span>AVAILABLE FOR WORK <b>✳</b> AVAILABLE FOR WORK <b>✳</b> AVAILABLE FOR WORK <b>✳</b> AVAILABLE FOR WORK <b>✳</b></span>
+      <span>AVAILABLE FOR WORK <b>✳</b> AVAILABLE FOR WORK <b>✳</b> AVAILABLE FOR WORK <b>✳</b> AVAILABLE FOR WORK <b>✳</b></span>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact__tag"><span>05</span> THE PART WHERE YOU EMAIL ME</div>
+    <a class="contact__big" href="mailto:tamil636@gmail.com">
+      <span>SAY</span><span>HI<em>.</em></span>
+    </a>
+    <div class="contact__bottom">
+      <a class="contact__mail" href="mailto:tamil636@gmail.com">tamil636@gmail.com ↗</a>
+      <div class="contact__links">
+        <a href="tel:+916369199759">+91 63691 99759</a>
+        <a href="https://linkedin.com/in/tamil-arasan-9b2418258" target="_blank" rel="noopener">LINKEDIN ↗</a>
+        <a href="https://github.com/Tamilarasan117-dev" target="_blank" rel="noopener">GITHUB ↗</a>
+        <a href="../assets/media/tamil-arasan-resume.pdf" target="_blank" rel="noopener">RESUME ↗</a>
+      </div>
+    </div>
+    <footer class="foot">
+      <span>© 2026 TAMIL ARASAN</span>
+      <span>MADE LOUD IN CHENNAI</span>
+      <span>NO TEMPLATES WERE HARMED</span>
+    </footer>
+  </section>
+</main>
+
+<div class="preview" id="preview" aria-hidden="true"><img id="previewImg" src="" alt=""></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<div class="case" id="case" role="dialog" aria-modal="true" aria-labelledby="caseTitle" hidden>
+  <div class="case__scrim" data-close></div>
+  <div class="case__panel">
+    <button class="case__close" type="button" data-close aria-label="Close">CLOSE ✕</button>
+    <p class="case__kicker" id="caseKicker"></p>
+    <h2 id="caseTitle"></h2>
+    <p class="case__copy" id="caseCopy"></p>
+    <ul class="case__points" id="casePoints"></ul>
+    <p class="case__stack" id="caseStack"></p>
+    <a class="case__cta" href="mailto:tamil636@gmail.com" data-close>ASK ME ABOUT THIS ↗</a>
+  </div>
+</div>
+
+<script src="../assets/vendor/gsap.min.js"></script>
+<script src="../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../assets/vendor/lenis.min.js"></script>
+<script src="../shared/studio-engine.js"></script>
+<script src="carousel.js?v=2"></script>
+<script src="app.js"></script>
+</body>
+</html>

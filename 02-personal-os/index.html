@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tamil Arasan — TAMIL://OS</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230c0b0a'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='26' fill='%23ebe6da' text-anchor='middle'%3ETA%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Tamil Arasan, software developer. A portfolio that boots." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=IBM+Plex+Mono:wght@300;400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="../shared/studio-ui.css" />
+</head>
+<body>
+
+<!-- BOOT -->
+<div class="boot" id="boot">
+  <pre class="boot__log" id="bootLog" aria-live="polite"></pre>
+  <div class="boot__bar"><i id="bootBar"></i></div>
+  <div class="boot__foot">
+    <span>TAMIL-OS 2.0 — 64K RAM SYSTEM</span>
+    <button id="skipBoot" type="button">SKIP BOOT [ESC]</button>
+  </div>
+  <div class="boot__scan" aria-hidden="true"></div>
+</div>
+
+<div class="screen" id="screen" aria-hidden="true">
+  <div class="wallpaper" aria-hidden="true">
+    <div class="wallpaper__glow"></div>
+    <div class="wallpaper__mark">TA</div>
+    <div class="wallpaper__grid"></div>
+  </div>
+
+  <!-- MENUBAR -->
+  <header class="menubar">
+    <div class="menubar__left">
+      <span class="menubar__logo">TAMIL<span>://</span>OS</span>
+      <button class="menu-item" data-menu="file">FILE</button>
+      <button class="menu-item" data-menu="go">GO</button>
+      <button class="menu-item" data-menu="help">HELP</button>
+    </div>
+    <div class="menubar__right">
+      <button class="pill" id="soundBtn" type="button" aria-pressed="false"><i></i> SOUND</button>
+      <span class="menubar__stat">CPU 12%</span>
+      <span id="osClock">00:00</span>
+    </div>
+  </header>
+
+  <!-- ICONS -->
+  <nav class="icons" aria-label="Desktop">
+    <button class="icon" data-open="about"><span class="icon__glyph">▤</span><span>ABOUT</span></button>
+    <button class="icon" data-open="work"><span class="icon__glyph">▦</span><span>WORK</span></button>
+    <button class="icon" data-open="skills"><span class="icon__glyph">⌘</span><span>SKILLS</span></button>
+    <button class="icon" data-open="timeline"><span class="icon__glyph">◷</span><span>TIMELINE</span></button>
+    <button class="icon" data-open="contact"><span class="icon__glyph">✉</span><span>CONTACT</span></button>
+    <button class="icon" data-open="player"><span class="icon__glyph">♫</span><span>MUSIC</span></button>
+    <button class="icon" data-open="spatial"><span class="icon__glyph">◈</span><span>3D / 4D</span></button>
+    <a class="icon" href="../assets/media/tamil-arasan-resume.pdf" target="_blank" rel="noopener"><span class="icon__glyph">⎙</span><span>RESUME</span></a>
+  </nav>
+
+  <!-- WINDOWS -->
+  <div class="stage" id="stage">
+
+    <section class="window" id="win-about" data-title="ABOUT.TXT" style="--x:20%;--y:12%;--w:560px">
+      <header class="window__bar">
+        <span class="window__title"><i></i>ABOUT.TXT</span>
+        <div class="window__btns">
+          <button data-min aria-label="Minimise">—</button>
+          <button data-max aria-label="Maximise">□</button>
+          <button data-close aria-label="Close">✕</button>
+        </div>
+      </header>
+      <div class="window__body about">
+        <div class="about__head">
+          <pre class="about__ascii" aria-hidden="true">
+ ████████╗ █████╗
+ ╚══██╔══╝██╔══██╗
+    ██║   ███████║
+    ██║   ██╔══██║
+    ██║   ██║  ██║
+    ╚═╝   ╚═╝  ╚═╝</pre>
+          <div>
+            <h1>Tamil Arasan</h1>
+            <p class="about__role">SOFTWARE DEVELOPER — DIGITAL TRANSFORMATION</p>
+            <p class="about__loc">Chennai, IN · 13.08°N 80.27°E</p>
+          </div>
+        </div>
+        <p class="about__copy">I engineer the mission-critical software a factory runs on: real-time dispatch telemetry, ACID-compliant project rooms, CAPEX pipelines, and edge shop-floor kiosks.</p>
+        <p class="about__copy">React / TypeScript on the client. Node.js, Supabase, and PostgreSQL with Row-Level Security (RLS) underneath — plus local Llama 3.2 RAG agents that never leave the building.</p>
+        <dl class="about__stats">
+          <div><dt>SYSTEMS SHIPPED</dt><dd>05</dd></div>
+          <div><dt>CGPA</dt><dd>8.5</dd></div>
+          <div><dt>LANGUAGES</dt><dd>2</dd></div>
+          <div><dt>SPREADSHEETS RETIRED</dt><dd>∞</dd></div>
+        </dl>
+        <p class="about__hint">Double-click <b>WORK</b> on the desktop. Or press <kbd>CTRL</kbd>+<kbd>K</kbd>.</p>
+      </div>
+    </section>
+
+    <section class="window" id="win-work" data-title="WORK.EXE" hidden style="--x:26%;--y:10%;--w:680px">
+      <header class="window__bar">
+        <span class="window__title"><i></i>WORK.EXE</span>
+        <div class="window__btns"><button data-min>—</button><button data-max>□</button><button data-close>✕</button></div>
+      </header>
+      <div class="window__body">
+        <p class="win-kicker">C:\TAMIL\WORK — 5 ITEMS</p>
+        <ul class="files">
+          <li><button class="file" data-project="dms"><span class="file__ico">▣</span><span class="file__name">Dispatch Management System</span><span class="file__meta">REACT · SUPABASE</span></button></li>
+          <li><button class="file" data-project="epms"><span class="file__ico">▣</span><span class="file__name">Enterprise Project Management</span><span class="file__meta">REACT · NODE</span></button></li>
+          <li><button class="file" data-project="capex"><span class="file__ico">▣</span><span class="file__name">CAPEX Tracker</span><span class="file__meta">REACT · SQL</span></button></li>
+          <li><button class="file" data-project="kiosk"><span class="file__ico">▣</span><span class="file__name">Shop-floor Kiosk</span><span class="file__meta">INDUSTRIAL</span></button></li>
+          <li><button class="file" data-project="ai"><span class="file__ico">▣</span><span class="file__name">Local AI Agent</span><span class="file__meta">PYTHON · OLLAMA</span></button></li>
+        </ul>
+        <p class="win-foot">Select a file to inspect. Everything here runs in production or on a factory floor.</p>
+      </div>
+    </section>
+
+    <section class="window" id="win-project" data-title="PROJECT" hidden style="--x:30%;--y:14%;--w:600px">
+      <header class="window__bar">
+        <span class="window__title"><i></i><b id="projTitle">PROJECT</b></span>
+        <div class="window__btns"><button data-min>—</button><button data-max>□</button><button data-close>✕</button></div>
+      </header>
+      <div class="window__body" id="projBody"></div>
+    </section>
+
+    <section class="window" id="win-skills" data-title="SKILLS.SYS" hidden style="--x:34%;--y:16%;--w:540px">
+      <header class="window__bar">
+        <span class="window__title"><i></i>SKILLS.SYS</span>
+        <div class="window__btns"><button data-min>—</button><button data-max>□</button><button data-close>✕</button></div>
+      </header>
+      <div class="window__body">
+        <pre class="term">$ skills --list --sorted
+
+FRONTEND      ████████████████████░  95
+BACKEND       ██████████████████░░░  88
+DATABASES     █████████████████░░░░  84
+INDUSTRIAL    ███████████████████░░  92
+AI / RAG      █████████████░░░░░░░░  68
+NETWORKING    ████████████░░░░░░░░░  60</pre>
+        <div class="chips">
+          <span>React</span><span>TypeScript</span><span>JavaScript</span><span>Vite</span><span>Node.js</span><span>REST</span><span>Supabase</span><span>PostgreSQL</span><span>MySQL</span><span>RLS</span><span>Python</span><span>Java</span><span>SQL</span><span>Ollama</span><span>Llama 3.2</span><span>RAG</span><span>nomic-embed-text</span><span>Cursor</span><span>Copilot</span><span>LAN/WAN</span><span>RS-485</span>
+        </div>
+        <p class="win-foot">Bars are honesty, not marketing. The gaps are where the next projects live.</p>
+      </div>
+    </section>
+
+    <section class="window" id="win-timeline" data-title="TIMELINE.LOG" hidden style="--x:22%;--y:20%;--w:560px">
+      <header class="window__bar">
+        <span class="window__title"><i></i>TIMELINE.LOG</span>
+        <div class="window__btns"><button data-min>—</button><button data-max>□</button><button data-close>✕</button></div>
+      </header>
+      <div class="window__body">
+        <ol class="log">
+          <li><span class="log__time">2025 — NOW</span><div><b>Software Developer — Digital Transformation &amp; IT</b><p>Indotech Transformer Limited, Chennai. Dispatch, project management, CAPEX, kiosk rollout.</p></div></li>
+          <li><span class="log__time">2021 — 2025</span><div><b>B.Tech — Information Technology</b><p>Kings Engineering College, Anna University. 8.5 CGPA.</p></div></li>
+          <li><span class="log__time">ALWAYS</span><div><b>Local AI &amp; 3D experiments</b><p>Ollama tool-calling, document retrieval, WebGL scenes, small tools.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="window" id="win-contact" data-title="CONTACT.TERMINAL" hidden style="--x:36%;--y:24%;--w:560px">
+      <header class="window__bar">
+        <span class="window__title"><i></i>CONTACT.TERMINAL</span>
+        <div class="window__btns"><button data-min>—</button><button data-max>□</button><button data-close>✕</button></div>
+      </header>
+      <div class="window__body">
+        <pre class="term">$ whoami
+tamil_arasan — software developer
+
+$ status
+open to interesting systems
+
+$ contact --list
+email     tamil636@gmail.com
+phone     +91 63691 99759
+linkedin  /in/tamil-arasan-9b2418258
+github    /Tamilarasan117-dev</pre>
+        <div class="contact__actions">
+          <a class="btn" href="mailto:tamil636@gmail.com">SEND MAIL ↗</a>
+          <a class="btn" href="https://linkedin.com/in/tamil-arasan-9b2418258" target="_blank" rel="noopener">LINKEDIN ↗</a>
+          <a class="btn" href="https://github.com/Tamilarasan117-dev" target="_blank" rel="noopener">GITHUB ↗</a>
+        </div>
+        <p class="win-foot">Response time: usually faster than a page load.</p>
+      </div>
+    </section>
+
+    <section class="window" id="win-player" data-title="PHOSPHOR.FM" hidden style="--x:40%;--y:18%;--w:380px">
+      <header class="window__bar">
+        <span class="window__title"><i></i>PHOSPHOR.FM</span>
+        <div class="window__btns"><button data-min>—</button><button data-max>□</button><button data-close>✕</button></div>
+      </header>
+      <div class="window__body player">
+        <div class="player__art"><span>♫</span><i class="player__scan"></i></div>
+        <p class="player__track">PHOSPHOR DREAMS</p>
+        <p class="player__sub">TAMIL-OS SESSION 001 · GENERATIVE</p>
+        <div class="player__wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <button class="player__play" id="playBtn" type="button">▶ PLAY AMBIENT</button>
+        <p class="win-foot">Synthesised live. No samples, no stream, no cookies.</p>
+      </div>
+    </section>
+
+    <section class="window" id="win-spatial" data-title="3D_4D_CORE.EXE" hidden style="--x:24%;--y:10%;--w:660px">
+      <header class="window__bar">
+        <span class="window__title"><i></i>3D_4D_CORE.EXE</span>
+        <div class="window__btns"><button data-min>—</button><button data-max>□</button><button data-close>✕</button></div>
+      </header>
+      <div class="window__body" style="padding:12px;">
+        <div id="os4DLab"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- TASKBAR -->
+  <footer class="taskbar">
+    <div class="taskbar__apps" id="taskbarApps"></div>
+    <div class="taskbar__hint">CTRL+K — COMMAND PALETTE</div>
+    <div class="taskbar__right"><span id="battery">▮▮▮▯ 82%</span><span>TAMIL-OS</span></div>
+  </footer>
+</div>
+
+<!-- COMMAND PALETTE -->
+<div class="palette" id="palette" hidden>
+  <div class="palette__box">
+    <div class="palette__input"><span>&gt;</span><input id="paletteInput" type="text" autocomplete="off" spellcheck="false" placeholder="type a command — about, work, skills, sound, contact…" aria-label="Command"></div>
+    <ul class="palette__list" id="paletteList"></ul>
+    <div class="palette__foot"><span>↑↓ NAVIGATE</span><span>ENTER RUN</span><span>ESC CLOSE</span></div>
+  </div>
+</div>
+
+<div class="crt" aria-hidden="true"></div>
+<script src="../assets/vendor/gsap.min.js"></script>
+<script src="../shared/studio-engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

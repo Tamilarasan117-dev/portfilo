@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tamil Arasan — Software Developer / Monolith</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230c0b0a'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='26' fill='%23ebe6da' text-anchor='middle'%3ETA%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Tamil Arasan — software engineer building the quiet systems that move factories. React, TypeScript, Node, PostgreSQL, and a little local AI." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="../shared/studio-ui.css" />
+</head>
+<body class="is-loading">
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__top">
+    <span>TA / PORTFOLIO</span>
+    <span>CHENNAI — IN</span>
+  </div>
+  <div class="loader__count"><span id="loadCount">00</span><i>%</i></div>
+  <div class="loader__bar"><i id="loadBar"></i></div>
+  <div class="loader__bottom">
+    <span>CALIBRATING SURFACE</span>
+    <span>13.0827° N / 80.2707° E</span>
+  </div>
+</div>
+
+<div class="grid-lines" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hud hud--top">
+  <a class="brand" href="#top" aria-label="Tamil Arasan, home">
+    <span class="brand__mark">TA</span>
+    <span class="brand__meta">TAMIL ARASAN<br><em>SOFTWARE DEVELOPER</em></span>
+  </a>
+  <div class="hud__center"><span class="dot"></span> OPEN FOR SELECT PROJECTS — 2026</div>
+  <button class="sound" id="soundBtn" type="button" aria-pressed="false">
+    <span class="sound__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="sound__label">SOUND OFF</span>
+  </button>
+</header>
+
+<aside class="rail rail--left" aria-hidden="true">
+  <span>SOFTWARE DEVELOPER</span><span class="rail__line"></span><span>13.0827° N</span>
+</aside>
+<aside class="rail rail--right" aria-hidden="true">
+  <span id="scrollPct">00</span><span class="rail__line"></span><span>SCROLL</span>
+</aside>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <canvas id="chrome" aria-hidden="true"></canvas>
+
+    <div class="measure" aria-hidden="true">
+      <div class="measure__h measure__h--1"><span>REF. 01 — SURFACE</span></div>
+      <div class="measure__h measure__h--2"><span>Ø 840 / LIQUID CHROME</span></div>
+      <div class="measure__v"><span>TOLERANCE ± 0.02</span></div>
+      <div class="measure__cross measure__cross--a">+</div>
+      <div class="measure__cross measure__cross--b">+</div>
+    </div>
+
+    <div class="hero__inner">
+      <p class="eyebrow reveal">PORTFOLIO / 2026 — <span class="lime">SIX SYSTEMS, ONE FACTORY</span></p>
+      <h1 class="hero__title">
+        <span class="line"><span class="word">TAMIL</span></span>
+        <span class="line"><span class="word">ARASAN<sup>01</sup></span></span>
+      </h1>
+      <div class="hero__foot">
+        <p class="hero__lede reveal">I engineer fault-tolerant enterprise software that keeps industrial operations moving — real-time dispatch telemetry, ACID-compliant project rooms, CAPEX pipelines, and edge shop-floor kiosks. <em>Precision over noise.</em></p>
+        <div class="hero__meta reveal">
+          <span>SOFTWARE DEVELOPER</span>
+          <span>INDOTECH TRANSFORMER</span>
+          <span>CHENNAI, IN</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <span>SCROLL TO MEASURE</span>
+      <span class="hero__scrollLine"></span>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>REACT <b>✳</b> TYPESCRIPT <b>✳</b> NODE.JS <b>✳</b> POSTGRESQL <b>✳</b> SUPABASE <b>✳</b> RLS <b>✳</b> OLLAMA <b>✳</b> LLAMA 3.2 <b>✳</b> RAG <b>✳</b> INDUSTRIAL UX <b>✳</b></span>
+      <span>REACT <b>✳</b> TYPESCRIPT <b>✳</b> NODE.JS <b>✳</b> POSTGRESQL <b>✳</b> SUPABASE <b>✳</b> RLS <b>✳</b> OLLAMA <b>✳</b> LLAMA 3.2 <b>✳</b> RAG <b>✳</b> INDUSTRIAL UX <b>✳</b></span>
+    </div>
+  </div>
+
+  <!-- MANIFESTO -->
+  <section class="manifesto" id="about">
+    <div class="section-tag"><span>01</span> MANIFESTO</div>
+    <div class="manifesto__body">
+      <p class="manifesto__text" data-split>
+        Most software wants attention. Mine wants to disappear — into the gate pass, the milestone, the budget line, the machine on the floor. <em>If the factory runs quieter, the build worked.</em>
+      </p>
+
+      <div class="manifesto__grid">
+        <figure class="plate">
+          <img src="../assets/media/factory.jpg" alt="Industrial factory interior with overhead cranes" loading="lazy">
+          <figcaption><span>PLATE 01</span><span>THE FLOOR / 2025</span></figcaption>
+        </figure>
+        <div class="manifesto__specs">
+          <div><span>BASE</span><b>Chennai, Tamil Nadu</b></div>
+          <div><span>ROLE</span><b>Software Developer — Digital Transformation &amp; IT</b></div>
+          <div><span>EDUCATION</span><b>B.Tech IT, Kings Engineering College</b></div>
+          <div><span>CURRENTLY</span><b>Turning paper workflows into products</b></div>
+          <div><span>OFF-SCREEN</span><b>Local LLMs, 3D web, long drives</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="work" id="work">
+    <div class="work__sticky">
+      <div class="work__head">
+        <div class="section-tag"><span>02</span> SELECTED SYSTEMS</div>
+        <p class="work__hint">DRAG / SCROLL →</p>
+      </div>
+
+      <div class="work__track" id="workTrack">
+        <article class="card" data-cursor="view" tabindex="0" role="button" aria-label="Open Dispatch Management System case study"
+          data-title="Dispatch Management System" data-kicker="CASE 01 — LOGISTICS"
+          data-copy="A dispatch desk that used to live in registers and phone calls, rebuilt as one continuous flow: work order, packing, loading, vehicle, gate, documents. Every stage visible, every role scoped."
+          data-points="6 workflow stages|Role-based access with database policies|Packed / loaded visibility in real time|Gate-pass and dispatch documentation"
+          data-stack="React · Vite · Supabase · PostgreSQL">
+          <div class="card__media"><img src="../assets/media/factory.jpg" alt="Dispatch and loading operations" loading="lazy"><span class="card__index">01</span></div>
+          <div class="card__info">
+            <h3>Dispatch Management System</h3>
+            <p>From gate pass to gate out.</p>
+            <span class="card__stack">REACT / SUPABASE / POSTGRES</span>
+          </div>
+        </article>
+
+        <article class="card" data-cursor="view" tabindex="0" role="button" aria-label="Open Enterprise Project Management System case study"
+          data-title="Enterprise Project Management" data-kicker="CASE 02 — OPERATIONS"
+          data-copy="Projects, milestones, assignments, planned dates and progress in one room. Built around the way a project actually slips — not the way a Gantt chart pretends it doesn't."
+          data-points="Milestones and task ownership|Gantt-style schedule visibility|Role and permission management|Backend validation for access control"
+          data-stack="React · Node.js · Supabase · PostgreSQL">
+          <div class="card__media"><img src="../assets/media/servers.jpg" alt="Server infrastructure" loading="lazy"><span class="card__index">02</span></div>
+          <div class="card__info">
+            <h3>Enterprise Project Management</h3>
+            <p>Every promise, with a date on it.</p>
+            <span class="card__stack">REACT / NODE / POSTGRES</span>
+          </div>
+        </article>
+
+        <article class="card" data-cursor="view" tabindex="0" role="button" aria-label="Open CAPEX Tracker case study"
+          data-title="CAPEX Tracker" data-kicker="CASE 03 — FINANCE"
+          data-copy="Capital expenditure, consolidated. Budgets, requisitions, purchase orders and invoices stop living in four different spreadsheets with four different truths."
+          data-points="Budget vs. commitment visibility|Purchase requisition and PO tracking|Invoice-linked records|Review-ready reporting structure"
+          data-stack="React · Database-backed workflow">
+          <div class="card__media"><img src="../assets/media/circuit.jpg" alt="Circuit board detail" loading="lazy"><span class="card__index">03</span></div>
+          <div class="card__info">
+            <h3>CAPEX Tracker</h3>
+            <p>One number everyone can trust.</p>
+            <span class="card__stack">REACT / SQL / REPORTING</span>
+          </div>
+        </article>
+
+        <article class="card" data-cursor="view" tabindex="0" role="button" aria-label="Open Shop-floor Kiosk case study"
+          data-title="Shop-floor Kiosk" data-kicker="CASE 04 — INDUSTRIAL"
+          data-copy="A workstation kiosk that gives operators machine status where they stand — including pause and resume — designed for gloves, glare and a shift that cannot stop for a loading spinner."
+          data-points="Machine operation monitoring|Kiosk deployment and configuration|Operator training and rollout|Issue tracking across machine workflows"
+          data-stack="Kiosk UI · Industrial integration · On-site rollout">
+          <div class="card__media"><img src="../assets/media/engineer.jpg" alt="Engineer working with industrial equipment" loading="lazy"><span class="card__index">04</span></div>
+          <div class="card__info">
+            <h3>Shop-floor Kiosk</h3>
+            <p>Software at the machine, not the office.</p>
+            <span class="card__stack">INDUSTRIAL UX / ROLLOUT</span>
+          </div>
+        </article>
+
+        <article class="card" data-cursor="view" tabindex="0" role="button" aria-label="Open Local AI Agent case study"
+          data-title="Local AI Agent" data-kicker="CASE 05 — EXPERIMENTS"
+          data-copy="A private assistant running on the machine, not someone else's cloud. Tool calling for calculations, dates and documents, with embeddings for retrieval and a memory that persists."
+          data-points="Ollama + Llama 3.2 locally|Tool calling for utilities|nomic-embed-text retrieval|Persistent conversation context"
+          data-stack="Python · Ollama · Llama 3.2 · RAG">
+          <div class="card__media"><img src="../assets/media/abstract1.jpg" alt="Abstract iridescent three-dimensional form" loading="lazy"><span class="card__index">05</span></div>
+          <div class="card__info">
+            <h3>Local AI Agent</h3>
+            <p>Intelligence that never leaves the room.</p>
+            <span class="card__stack">PYTHON / OLLAMA / RAG</span>
+          </div>
+        </article>
+
+        <article class="card card--end" data-cursor="view">
+          <div class="card__end">
+            <span>05 SYSTEMS</span>
+            <p>…and the next one is yours.</p>
+            <a href="#contact">START A PROJECT ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3D / 4D SPATIAL ENGINE -->
+  <section class="caps" id="spatial-lab" style="padding-top: 40px; padding-bottom: 40px;">
+    <div class="section-tag"><span>02.5</span> 3D / 4D SIMULATION</div>
+    <p style="max-width: 64ch; opacity: 0.78; margin: 0 0 22px; line-height: 1.6;">
+      Interactive 4-dimensional hypercube (tesseract) and 3D parametric geometry projected in real time via stereographic W-axis rotation. Drag to orbit in 3D space or tune 4D phase velocity.
+    </p>
+    <div id="monolith4DLab"></div>
+  </section>
+
+  <!-- CAPABILITIES -->
+  <section class="caps" id="skills">
+    <div class="section-tag"><span>03</span> CAPABILITIES</div>
+    <div class="caps__list">
+      <div class="cap-row">
+        <span class="cap-row__no">01</span>
+        <h3>Frontend</h3>
+        <p>React, TypeScript, JavaScript, Vite, HTML5, CSS3 — interfaces that stay fast under real data.</p>
+        <span class="cap-row__tags">REACT / TS / VITE</span>
+      </div>
+      <div class="cap-row">
+        <span class="cap-row__no">02</span>
+        <h3>Backend &amp; Data</h3>
+        <p>Node.js, REST APIs, Supabase, PostgreSQL, MySQL, schema design, Row Level Security.</p>
+        <span class="cap-row__tags">NODE / SQL / RLS</span>
+      </div>
+      <div class="cap-row">
+        <span class="cap-row__no">03</span>
+        <h3>Industrial Systems</h3>
+        <p>Dispatch, project management, CAPEX, kiosk monitoring and the workflows underneath them.</p>
+        <span class="cap-row__tags">DMS / EPMS / CAPEX</span>
+      </div>
+      <div class="cap-row">
+        <span class="cap-row__no">04</span>
+        <h3>AI &amp; Tooling</h3>
+        <p>Ollama, Llama 3.2, RAG fundamentals, embeddings, Cursor, Copilot, Codex, Claude.</p>
+        <span class="cap-row__tags">LLM / RAG / AUTOMATION</span>
+      </div>
+      <div class="cap-row">
+        <span class="cap-row__no">05</span>
+        <h3>IT &amp; Networks</h3>
+        <p>LAN/WAN fundamentals, troubleshooting, industrial connectivity, RS-485 basics.</p>
+        <span class="cap-row__tags">NETWORK / SUPPORT</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAJECTORY -->
+  <section class="trajectory" id="experience">
+    <div class="section-tag"><span>04</span> TRAJECTORY</div>
+    <div class="traj">
+      <div class="traj__line" aria-hidden="true"><i id="trajFill"></i></div>
+
+      <div class="traj__item">
+        <span class="traj__year">2025 — NOW</span>
+        <div class="traj__body">
+          <h3>Software Developer — Digital Transformation &amp; IT</h3>
+          <p class="traj__org">Indotech Transformer Limited · Chennai</p>
+          <p>Building internal products that replace manual tracking: dispatch, project management, capital expenditure. Working directly with the people who use them, then staying for the rollout.</p>
+          <ul>
+            <li>React / TypeScript features across business-critical apps</li>
+            <li>Supabase + PostgreSQL, role-based permissions, RLS</li>
+            <li>Shop-floor kiosk deployment, testing and user training</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="traj__item">
+        <span class="traj__year">2021 — 2025</span>
+        <div class="traj__body">
+          <h3>B.Tech — Information Technology</h3>
+          <p class="traj__org">Kings Engineering College · Anna University</p>
+          <p>Graduated with 8.5 CGPA. Learned the fundamentals properly, then spent the rest of the time shipping things that were not coursework.</p>
+        </div>
+      </div>
+
+      <div class="traj__item">
+        <span class="traj__year">ALWAYS</span>
+        <div class="traj__body">
+          <h3>Independent Experiments</h3>
+          <p class="traj__org">Local AI · 3D web · Tooling</p>
+          <p>Ollama agents with tool calling and retrieval; WebGL scenes; small utilities that remove one annoyance at a time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="section-tag"><span>05</span> CONTACT</div>
+    <p class="contact__eyebrow">HAVE A SYSTEM THAT NEEDS TO EXIST?</p>
+    <a class="contact__big" href="mailto:tamil636@gmail.com" data-cursor="mail">
+      <span>LET'S</span><span><em>build</em> IT.</span>
+    </a>
+    <div class="contact__row">
+      <a href="mailto:tamil636@gmail.com">tamil636@gmail.com ↗</a>
+      <a href="tel:+916369199759">+91 63691 99759</a>
+      <a href="https://linkedin.com/in/tamil-arasan-9b2418258" target="_blank" rel="noopener">LINKEDIN ↗</a>
+      <a href="https://github.com/Tamilarasan117-dev" target="_blank" rel="noopener">GITHUB ↗</a>
+    </div>
+    <footer class="foot">
+      <span>© 2026 TAMIL ARASAN</span>
+      <span>DESIGNED &amp; BUILT IN CHENNAI</span>
+      <span id="clock">--:--:-- IST</span>
+    </footer>
+  </section>
+</main>
+
+<div class="cursor" id="cursor" aria-hidden="true"><span id="cursorLabel"></span></div>
+
+<!-- CASE STUDY -->
+<div class="case" id="case" role="dialog" aria-modal="true" aria-labelledby="caseTitle" hidden>
+  <div class="case__scrim" data-close></div>
+  <div class="case__panel">
+    <button class="case__close" type="button" data-close aria-label="Close case study">CLOSE ✕</button>
+    <p class="case__kicker" id="caseKicker"></p>
+    <h2 id="caseTitle"></h2>
+    <p class="case__copy" id="caseCopy"></p>
+    <ul class="case__points" id="casePoints"></ul>
+    <p class="case__stack" id="caseStack"></p>
+    <a class="case__cta" href="#contact" data-close>DISCUSS SOMETHING LIKE THIS ↗</a>
+  </div>
+</div>
+
+<script src="../assets/vendor/gsap.min.js"></script>
+<script src="../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../assets/vendor/lenis.min.js"></script>
+<script src="../shared/studio-engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
